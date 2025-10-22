@@ -1,4 +1,4 @@
-# Simple Interest Calculator
+# Simple Interest Calculation
 
 This project calculates **Simple Interest** using a shell script.  
 It demonstrates basic Git and GitHub operations, including creating repositories, branches, pull requests, and merges.
